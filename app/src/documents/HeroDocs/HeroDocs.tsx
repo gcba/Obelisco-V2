@@ -254,7 +254,7 @@ const HeroHeaderDocs: React.FC = () => {
                         </div>
 
                         {/* etiquetas */}
-                        <div className="d-flex flex-wrap column-gap-2 row-gap-4">
+                        <div className="d-flex flex-wrap column-gap-2 row-gap-4 align-items-center">
                           <span className="me-3 fw-semibold">Texto de las etiquetas: </span>
                           <span className="badge badge-s-default">Etiqueta</span>
                           <span className="badge badge-s-default">Etiqueta</span>

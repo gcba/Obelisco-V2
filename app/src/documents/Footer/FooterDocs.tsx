@@ -101,25 +101,25 @@ const FooterDocs: React.FC = () => {
                     <div className="col-12 col-md-5 col-xl-4 footer-content-img">
                       <img
                         className="d-md-none"
-                        src={`${basePath}/images/logo-footer-mobile.svg`}
+                        src="https://gcba.github.io/assets/footer/logo-footer-mobile.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="48"
                       />
                       <img
                         className="d-none d-md-inline"
-                        src={`${basePath}/images/logo-footer.svg`}
-                        alt="Logo de Ciudad de Buenos Aires"
-                        height="40"
-                      />
-                      <img
-                        className=" d-md-none"
-                        src={`${basePath}/images/footer_escudo_atractiva_sm.svg`}
+                        src="https://gcba.github.io/assets/footer/logo-footer.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
                       <img
                         className="d-none d-md-inline"
-                        src={`${basePath}/images/footer_escudo_atractiva.svg`}
+                        src="https://gcba.github.io/assets/footer/footer_escudo_atractiva.svg"
+                        alt="Logo de Ciudad de Buenos Aires"
+                        height="40"
+                      />
+                      <img
+                        className=" d-md-none"
+                        src="https://gcba.github.io/assets/footer/footer_escudo_atractiva_sm.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
@@ -173,25 +173,25 @@ const FooterDocs: React.FC = () => {
                     <div className="col-12 col-md-5 col-xl-4 footer-content-img">
                       <img
                         className="d-md-none"
-                        src={`${basePath}/images/logo-footer-mobile.svg`}
+                        src="https://gcba.github.io/assets/footer/logo-footer-mobile.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="48"
                       />
                       <img
                         className="d-none d-md-inline"
-                        src={`${basePath}/images/logo-footer.svg`}
+                        src="https://gcba.github.io/assets/footer/logo-footer.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
                       <img
                         className="d-none d-md-inline"
-                        src={`${basePath}/images/footer_escudo_atractiva.svg`}
+                        src="https://gcba.github.io/assets/footer/footer_escudo_atractiva.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
                       <img
                         className=" d-md-none"
-                        src={`${basePath}/images/footer_escudo_atractiva_sm.svg`}
+                        src="https://gcba.github.io/assets/footer/footer_escudo_atractiva_sm.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
@@ -327,25 +327,25 @@ const FooterDocs: React.FC = () => {
                     <div className="col-12 col-md-5 col-xl-4 footer-content-img">
                       <img
                         className="d-md-none"
-                        src={`${basePath}/images/logo-footer-mobile.svg`}
+                        src="https://gcba.github.io/assets/footer/logo-footer-mobile.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="48"
                       />
                       <img
                         className="d-none d-md-inline"
-                        src={`${basePath}/images/logo-footer.svg`}
+                        src="https://gcba.github.io/assets/footer/logo-footer.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
                       <img
                         className="d-none d-md-inline"
-                        src={`${basePath}/images/footer_escudo_atractiva.svg`}
+                        src="https://gcba.github.io/assets/footer/footer_escudo_atractiva.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />
                       <img
                         className=" d-md-none"
-                        src={`${basePath}/images/footer_escudo_atractiva_sm.svg`}
+                        src="https://gcba.github.io/assets/footer/footer_escudo_atractiva_sm.svg"
                         alt="Logo de Ciudad de Buenos Aires"
                         height="40"
                       />

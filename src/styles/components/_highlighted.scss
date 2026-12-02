@@ -197,8 +197,8 @@ Destacado vertical
   padding-top: 3rem;
   padding-bottom: 3rem;
   background-color: $white;
-  border-radius: 0.5rem;
-
+  border-radius: 0;
+  
   @include media-breakpoint-down(xl) {
     padding-top: 0;
     padding-bottom: 0;

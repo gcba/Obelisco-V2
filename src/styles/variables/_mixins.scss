@@ -5,3 +5,36 @@ $spacer: 0.25rem;
 }
 
 $border-radius-lg: 30px;
+
+// Accionables Cabeceras de página
+
+// Variante botones
+@mixin accionable-boton-heros {
+  div.btn-hero {
+    display: flex;
+    gap: 24px 8px;
+    @media (width <= 360px) {
+      display: grid;
+
+      button {
+        width: 100%;
+        display: block;
+      }
+    }
+  }
+}
+// Variante botones
+
+@mixin accionable-desplegable-heros{
+  @media (max-width: 360px){
+    .dropdown{
+      width: 100%;
+
+      .btn-dropdown{
+        max-width: 100%;
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+  }
+}

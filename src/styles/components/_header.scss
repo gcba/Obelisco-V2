@@ -1,3 +1,5 @@
+@import '../variables/mixins';
+
 // Custom variables and mixins
 $navbar-container-width: 1366px;
 $navbar-container-padding-x: 60px;
@@ -718,39 +720,12 @@ div.container-headers {
           // Accionables
 
           // Accionable desplegables
-          div.container-dropdowns {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 24px;
-
-            .dropdown-menu .dropdown-item {
-              display: flex;
-            }
-
-            .dropdown .btn.btn-dropdown.btn-dropdown-border,
-            .dropdown .btn-dropdown.btn-dropdown-border.progression-link {
-              border-radius: 25px;
-            }
-          }
-
+          @include accionable-desplegable-heros;
           // Accionable desplegables
 
-          // Accionable boton
-          // Son los mismos estilos que en la hoja de hero.scss
-          div.btn-hero {
-            display: flex;
-            gap: 24px 8px;
-            @media (width <= 360px) {
-              display: grid;
-
-              button {
-                width: 100%;
-                display: block;
-              }
-            }
-          }
-
-          // Accionable boton
+          // Variante botones
+          @include accionable-boton-heros;
+          // Variante botones
 
           // Variante buscador
           // Son los mismos estilos que en la hoja de hero.scss

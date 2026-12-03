@@ -65,6 +65,9 @@ Destacado vertical
       a.btn,
       a.download-link {
         display: flex;
+        @media (max-width: 360px) {
+          width: 100%;
+        }
       }
     }
   }

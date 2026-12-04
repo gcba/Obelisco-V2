@@ -720,11 +720,13 @@ div.container-headers {
           // Accionables
 
           // Accionable desplegables
-          @include accionable-desplegable-heros;
+          @include accionable-desplegable-boton-heros;
+
           // Accionable desplegables
 
           // Variante botones
           @include accionable-boton-heros;
+
           // Variante botones
 
           // Variante buscador

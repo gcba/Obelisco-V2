@@ -350,6 +350,13 @@ export const HERO_MULTIMEDIA_DESPLEGABLES = `<div class="container-headers">
                       <span class="item-text">Opción de navegación</span>
                     </a>
                 </div>
+                {/* Boton de navegacion */}
+                <div className="nav-item">
+                  <a className="nav-link nav-link-lg border-link" href="">
+                    Botón
+                  </a>
+                </div>
+                {/* Boton de navegacion */}
               </div>
             </div>
           </div>

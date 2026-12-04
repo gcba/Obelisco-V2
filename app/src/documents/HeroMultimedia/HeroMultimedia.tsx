@@ -126,7 +126,7 @@ const HeroMultimediaDocs: React.FC = () => {
                           brevemente su función.
                         </p>
 
-                        <div className="container-dropdowns">
+                        <div className="nav-pills d-grid d-sm-flex flex-wrap column-gap-2 row-gap-4">
                           <div className="dropdown">
                             <button
                               type="button"
@@ -410,7 +410,7 @@ const HeroMultimediaDocs: React.FC = () => {
                         </p>
 
                         {/* Accionable desplegables */}
-                        <div className="container-dropdowns">
+                        <div className="nav-pills d-grid d-sm-flex flex-wrap column-gap-2 row-gap-4">
                           <div className="dropdown">
                             <button
                               type="button"
@@ -460,6 +460,14 @@ const HeroMultimediaDocs: React.FC = () => {
                               </a>
                             </div>
                           </div>
+
+                          {/* Boton de navegacion */}
+                          <div className="nav-item">
+                            <a className="nav-link nav-link-lg border-link" href="">
+                              Botón
+                            </a>
+                          </div>
+                          {/* Boton de navegacion */}
                         </div>
                         {/* Accionable desplegables */}
                       </div>

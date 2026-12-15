@@ -23,14 +23,15 @@ $border-radius-lg: 30px;
     }
   }
 }
+
 // Variante botones
 
-@mixin accionable-desplegable-heros{
-  @media (max-width: 360px){
-    .dropdown{
+@mixin accionable-desplegable-heros {
+  @media (width <= 360px) {
+    .dropdown {
       width: 100%;
 
-      .btn-dropdown{
+      .btn-dropdown {
         max-width: 100%;
         display: flex;
         justify-content: space-between;

@@ -1109,7 +1109,7 @@ const CardDocs: React.FC = () => {
 
           <div className="max-items-2" style={{ marginTop: '32px' }}>
             <div className="col">
-              <p className="text-xl mb-2">Temática</p>
+              <p className="text-xl mb-2">Visuales</p>
               <p className="text-md">Se utiliza para destacar y enlazar a sitios externos del sector o área.</p>
             </div>
             <div className="col">

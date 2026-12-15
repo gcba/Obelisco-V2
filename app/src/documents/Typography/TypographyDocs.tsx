@@ -46,8 +46,8 @@ const SECTIONS_UX = [
             <img src={`${basePath}/images/tipografia/tipografia_1.svg`} className="w-100 pb-4" alt="Familia Archivo" />
             <p className="text-xl mb-2">Archivo</p>
             <p>
-              Es una tipografía <i>sans-serif</i> grotesca diseñada para ser usada simultáneamente en plataformas
-              impresas y digitales.
+              Es una tipografía <i>sans-serif</i> de estilo grotesco, con trazos rectos y gran altura de x, diseñada
+              para interfaces digitales con alta legibilidad.
             </p>
           </div>
           <div className="col">

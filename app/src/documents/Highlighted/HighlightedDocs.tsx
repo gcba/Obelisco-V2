@@ -1,4 +1,6 @@
 import Image from 'next/image';
+// import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
+// import { dracula } from 'react-syntax-highlighter/dist/esm/styles/prism';
 
 import CodeBox from '@/components/CodeBox';
 import LinkClient from '@/components/LinkClient';
@@ -910,6 +912,425 @@ const HighlightedDocs: React.FC = () => {
     },
   ];
 
+  const SECTION_UX = [
+    {
+      title: 'Uso',
+      firstTitle: true,
+      content: (
+        <>
+          <div>
+            <p className="text-xl">Cuándo usar</p>
+            <ul className="list-informative-bullet">
+              <li>Para resaltar un contenido, servicio o campaña prioritaria dentro de la página.</li>
+              <li>
+                Para dirigir a la persona usuaria hacia una acción concreta. El destacado siempre lleva al menos una
+                acción: un botón, una descarga o un enlace.
+              </li>
+              <li>Para acompañar un mensaje con una imagen que aporte contexto.</li>
+            </ul>
+          </div>
+          <div className="list-informative" style={{ marginTop: '32px' }}>
+            <p className="text-xl">Cuándo no usar</p>
+            <ul className="list-informative-bullet">
+              <li>Cuando el contenido no tiene prioridad sobre el resto de la página.</li>
+              <li>Cuando el contenido no lleva a ninguna acción. El destacado siempre tiene accionables.</li>
+              <li>Para listar varios contenidos del mismo nivel. En ese caso, usá Tarjetas.</li>
+              <li>Para comunicar un aviso o un mensaje del sistema. En ese caso, usá Alertas o Banner.</li>
+            </ul>
+          </div>
+        </>
+      ),
+    },
+    {
+      title: 'Tipos',
+    },
+    {
+      subtitle: 'Banner',
+      content: (
+        <>
+          <p className="text-md">
+            Muestra un solo contenido destacado con imagen, título, descripción y acciones. Se usa para resaltar un
+            servicio, una campaña o un contenido prioritario de la página. Puede ir con o sin imagen.
+          </p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_1.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      subtitle: 'Conjunto',
+      content: (
+        <>
+          <p className="text-md">
+            Muestra dos destacados, uno al lado del otro, cada uno con imagen, título, descripción y acciones. Se usa
+            cuando hay dos contenidos con la misma prioridad. Siempre va de a dos:{' '}
+            <strong>nunca se usa un destacado conjunto solo.</strong>
+          </p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_2.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      title: 'Contenido',
+      content: (
+        <>
+          <p className="text-md">Recomendaciones para cada elemento del destacado.</p>
+        </>
+      ),
+    },
+    {
+      subtitle: 'Imagen',
+      content: (
+        <>
+          <p className="text-md">
+            Usá una imagen que aporte contexto al mensaje. Formatos JPG, PNG o WebP optimizados.
+          </p>
+        </>
+      ),
+    },
+    {
+      subtitle: 'Título',
+      content: (
+        <>
+          <p className="text-md">Breve y directo. Nombra el contenido que se destaca. </p>
+        </>
+      ),
+    },
+    {
+      subtitle: 'Descripción',
+      content: (
+        <>
+          <p className="text-md">Amplía el título en pocas líneas. Evitá repetir lo que ya dice el título.</p>
+        </>
+      ),
+    },
+    {
+      subtitle: 'Acciones',
+      content: (
+        <>
+          <p className="text-md">Obligatorias. Puede llevar uno de estos accionables:</p>
+          <ul className="list-informative-bullet">
+            <li>
+              1 botón: para una acción concreta dentro del sitio, como inscribirse, iniciar un trámite o conocer un
+              servicio.
+            </li>
+            <li>
+              2 botones: cuando hay una acción principal y una alternativa. El primario va primero y el secundario
+              después.
+            </li>
+            <li>Botón de descarga: para descargar un único archivo, por ejemplo un PDF.</li>
+            <li>Enlace: para dirigir a un sitio externo a buenosaires.gob.ar. Indica que se abre en otra pestaña.</li>
+          </ul>
+
+          <p className="text-md">
+            En mobile, los botones ocupan todo el ancho y se apilan; el enlace mantiene el ancho de su texto.
+          </p>
+
+          <Image
+            src={`${basePath}/images/destacado/destacado_3.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+  ];
+
+  const SPECS = [
+    {
+      title: 'Anatomía',
+      firstTitle: true,
+      content: (
+        <>
+          <Image
+            src={`${basePath}/images/destacado/destacado_4.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+
+          <div className="responsive-scroll mt-4" tabIndex={0}>
+            <table className="table">
+              <thead>
+                <tr>
+                  <th scope="col" className="tb-text">
+                    Elemento
+                  </th>
+                  <th scope="col" className="tb-text">
+                    Carácter
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Contenedor</td>
+                  <td>
+                    Agrupa el contenido y aplica el fondo (claro, oscuro, gradiente o sin fondo). Solo aparece en la
+                    disposición En contenedor.
+                  </td>
+                </tr>
+                <tr>
+                  <td>2. Imagen </td>
+                  <td>Opcional. Imagen que aporta contexto al mensaje.</td>
+                </tr>
+                <tr>
+                  <td>3. Título</td>
+                  <td>Obligatorio. Nombra el contenido que se destaca.</td>
+                </tr>
+                <tr>
+                  <td>4. Descripción</td>
+                  <td>Obligatoria. Amplía el título en pocas líneas.</td>
+                </tr>
+                <tr>
+                  <td>5. Acciones</td>
+                  <td>Obligatorias. Pueden ser 1 o 2 botones, un botón de descarga o un enlace.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </>
+      ),
+    },
+    {
+      title: 'Variantes',
+      content: (
+        <>
+          <p className="text-md">
+            El destacado varía según el dispositivo, el tipo, la imagen, el fondo, la ubicación de la imagen y la
+            disposición.
+          </p>
+        </>
+      ),
+    },
+    {
+      subtitle: 'Dispositivo: Desktop / Tablet / Mobile',
+      content: (
+        <>
+          <p className="text-md mb-4">
+            Cada variante tiene versión Desktop, Tablet y Mobile. En Tablet y Mobile la ubicación de la imagen es fija
+            (Default). En Mobile, los botones (1 o 2 CTA y descarga) ocupan todo el ancho y se apilan con el primario
+            arriba. El enlace mantiene el ancho de su texto.{' '}
+          </p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_5.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      subtitle: 'Tipo: Banner / Conjunto',
+      content: (
+        <>
+          <p className="text-md mb-4">
+            Banner muestra un solo destacado. Conjunto va siempre de a dos, uno al lado del otro, y solo existe en ancho
+            completo.
+          </p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_6.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      subtitle: 'Multimedia: Con imagen / Sin imagen',
+      content: (
+        <>
+          <p className="text-md mb-4">El destacado puede llevar una imagen o mostrar solo el texto y las acciones.</p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_7.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      subtitle: 'Fondo',
+      content: (
+        <>
+          <p className="text-md mb-4">
+            Light (claro), Dark (oscuro), Gradiente o Sin fondo. Gradiente solo existe en contenedor y no está
+            disponible para Conjunto.
+          </p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_8.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      subtitle: 'Ubicación de la imagen: Izquierda / Derecha',
+      content: (
+        <>
+          <p className="text-md mb-4">En Desktop, la imagen puede ir a la izquierda o a la derecha del texto.</p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_9.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      subtitle: 'Disposición: Ancho completo / En contenedor',
+      content: (
+        <>
+          <p className="text-md mb-4">
+            Define si el destacado ocupa todo el ancho o se muestra dentro de un contenedor.
+          </p>
+          <Image
+            src={`${basePath}/images/destacado/destacado_10.svg`}
+            alt="Ejemplo de destacado ban ner"
+            width="800"
+            height="200"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+  ];
+
+  const ACCESSIBILITY = [
+    {
+      title: 'Navegación alternativa',
+      firstTitle: true,
+      content: (
+        <>
+          <p className="text-md mb-4">
+            El componente de accesos está construido para ser accesible mediante navegación por teclado y reconocible
+            por lectores de pantalla.
+          </p>
+          <span className="badge badge-s-default ms-1">TAB</span>
+          <span className="badge badge-s-default">ENTER</span>
+          <p className="text-md mb-4 mt-2">
+            Utilizando el <i>tab</i> la persona usuaria puede navegar a través de elementos de la interfaz. Acciones
+            como cerrar o activar botones se pueden realizar con las teclas <i>Enter</i> o <i>space</i>.
+          </p>
+
+          <Image
+            src={`${basePath}/images/access/accesos_accesibilidad.svg`}
+            alt="Navegacion alternativa de los accesos"
+            width="738"
+            height="400"
+            className="img-fluid"
+          />
+        </>
+      ),
+    },
+    {
+      title: 'Etiquetado descriptivo',
+      content: (
+        <>
+          <p className="text-md   pt-2">
+            Las alertas deben incluir etiquetas semánticas y atributos ARIA que comuniquen correctamente su propósito y
+            estado al usuario, especialmente a las tecnologías asistivas.
+          </p>
+          <p className="text-md">
+            El atributo <i>role=&quot;alert&quot;</i> informa al lector de pantalla que el contenido es importante y
+            requiere atención inmediata. Se anuncian automáticamente sin necesidad de que el foco del teclado se
+            desplace al elemento.
+          </p>
+          {/* <SyntaxHighlighter language="html" style={dracula} wrapLongLines>
+            {ACCESS_ACCESSIBILITY}
+          </SyntaxHighlighter> */}
+          <p className="text-md mt-4 mb-3">
+            Cuando la alerta tenga un título y una descripción, ambos deben estar correctamente asociados. Se recomienda
+            usar <i>aria-labelledby</i> y <i>aria-describedby</i> para garantizar una lectura secuencial.
+          </p>
+          {/* <SyntaxHighlighter language="html" style={dracula} wrapLongLines>
+            {ACCESS_ACCESSIBILITY_2}
+          </SyntaxHighlighter> */}
+        </>
+      ),
+    },
+    {
+      title: 'Criterios WCAG aplicados',
+      content: (
+        <>
+          <a
+            className="external"
+            href="https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Success Criterion 1.3.1 Info and Relationships (Level A)
+          </a>
+          <p>
+            La información, la estructura y las relaciones transmitidas a través de la presentación pueden determinarse
+            mediante programación o están disponibles en el texto.
+          </p>
+
+          <a
+            className="external"
+            href="https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Success Criterion 1.4.11 Non-Text Contrast (Level AA)
+          </a>
+          <p>
+            La presentación visual de elementos de la interfaz de usuario y objetos gráficos tiene por lo menos una
+            relación de contraste de 3:1 con respecto a los colores adyacentes.{' '}
+          </p>
+
+          <a
+            className="external"
+            href="https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Success Criterion 2.1.1 Keyboard (Level A){' '}
+          </a>
+          <p>Todas las funcionalidades del contenido se puede operar a través de una interfaz de teclado.</p>
+
+          <a
+            className="external"
+            href="https://www.w3.org/WAI/WCAG21/Understanding/focus-visible.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Success Criterion 2.4.7 Focus Visible (Level AA){' '}
+          </a>
+          <p>
+            Cualquier interfaz de usuario operable por teclado tiene un modo de operación donde el indicador de enfoque
+            del teclado es visible. Cuando utiliza un teclado para navegar por los componentes, los enlaces tienen un
+            subrayado visible y un recuadro <i>outline</i> que indica que los enlaces son interactivos.
+          </p>
+        </>
+      ),
+    },
+  ];
+
   return (
     <>
       <ComponentHeader
@@ -918,7 +1339,22 @@ const HighlightedDocs: React.FC = () => {
           'Los destacados permiten resaltar contenido relevante que requiere un nivel jerárquico mayor al resto de la información. Se usa para captar la atención de la persona usuaria incorporando imágenes, accionables y otros elementos interactivos.',
         ]}
       />
-      <Tabs sectionDev={SECTIONS_DEV} />
+      <Tabs
+        sectionDev={SECTIONS_DEV}
+        sectionUx={SECTION_UX}
+        customSections={[
+          {
+            title: 'Especificaciones',
+            id: 'section-specs',
+            sectionContent: SPECS,
+          },
+          {
+            title: 'Accesibilidad',
+            id: 'accessibility',
+            sectionContent: ACCESSIBILITY,
+          },
+        ]}
+      />{' '}
     </>
   );
 };

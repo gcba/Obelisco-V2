@@ -81,28 +81,28 @@ export const FOOTER = `<h2 class="sr-only">Navegación de pie de página</h2>
     <section class="footer-legal-section">
       <h3 class="sr-only">Información gubernamental</h3>
       <div class="row align-items-center">
-        <div class="col-12 col-md-5 col-xl-4 footer-content-img">
+        <div className="col-12 col-md-5 col-xl-4 footer-content-img">
           <img
-            class="d-md-none"
-            src="footer/logo-footer-mobile.svg"
+            className="d-md-none"
+            src="https://gcba.github.io/assets/footer/logo-footer-mobile.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="48"
           />
           <img
-            class="d-none d-md-inline"
-            src="footer/logo-footer.svg"
+            className="d-none d-md-inline"
+            src="https://gcba.github.io/assets/footer/logo-footer.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="40"
           />
           <img
-            class="d-md-none"
-            src="footer/footer_escudo_atractiva_sm"
+            className="d-none d-md-inline"
+            src="https://gcba.github.io/assets/footer/footer_escudo_atractiva.svg"
             alt="Logo de Ciudad de Buenos Aires"
-            height="48"
+            height="40"
           />
           <img
-            class="d-none d-md-inline"
-            src="footer/footer_escudo_atractiva.svg"
+            className=" d-md-none"
+            src="https://gcba.github.io/assets/footer/footer_escudo_atractiva_sm.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="40"
           />
@@ -157,28 +157,28 @@ export const FOOTER_LEGALS = `<h2 class="sr-only">Navegación de pie de página<
     <section class="footer-legal-section">
       <h3 class="sr-only">Información gubernamental</h3>
       <div class="row align-items-center">
-        <div class="col-12 col-md-5 col-xl-4 footer-content-img">
+        <div className="col-12 col-md-5 col-xl-4 footer-content-img">
           <img
-            class="d-md-none"
-            src="footer/logo-footer-mobile.svg"
+            className="d-md-none"
+            src="https://gcba.github.io/assets/footer/logo-footer-mobile.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="48"
           />
           <img
-            class="d-none d-md-inline"
-            src="footer/logo-footer.svg"
+            className="d-none d-md-inline"
+            src="https://gcba.github.io/assets/footer/logo-footer.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="40"
           />
           <img
-            class="d-md-none"
-            src="footer/footer_escudo_atractiva_sm"
+            className="d-none d-md-inline"
+            src="https://gcba.github.io/assets/footer/footer_escudo_atractiva.svg"
             alt="Logo de Ciudad de Buenos Aires"
-            height="48"
+            height="40"
           />
           <img
-            class="d-none d-md-inline"
-            src="footer/footer_escudo_atractiva.svg"
+            className=" d-md-none"
+            src="https://gcba.github.io/assets/footer/footer_escudo_atractiva_sm.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="40"
           />
@@ -319,28 +319,28 @@ export const FOOTER_INDICATOR = `<h2 class="sr-only">Navegación de pie de pági
     <section class="footer-legal-section">
       <h3 class="sr-only">Información gubernamental</h3>
       <div class="row align-items-center">
-        <div class="col-12 col-md-5 col-xl-4 footer-content-img">
+        <div className="col-12 col-md-5 col-xl-4 footer-content-img">
           <img
-            class="d-md-none"
-            src="footer/logo-footer-mobile.svg"
+            className="d-md-none"
+            src="https://gcba.github.io/assets/footer/logo-footer-mobile.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="48"
           />
           <img
-            class="d-none d-md-inline"
-            src="footer/logo-footer.svg"
+            className="d-none d-md-inline"
+            src="https://gcba.github.io/assets/footer/logo-footer.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="40"
           />
           <img
-            class="d-md-none"
-            src="footer/footer_escudo_atractiva_sm"
+            className="d-none d-md-inline"
+            src="https://gcba.github.io/assets/footer/footer_escudo_atractiva.svg"
             alt="Logo de Ciudad de Buenos Aires"
-            height="48"
+            height="40"
           />
           <img
-            class="d-none d-md-inline"
-            src="footer/footer_escudo_atractiva.svg"
+            className=" d-md-none"
+            src="https://gcba.github.io/assets/footer/footer_escudo_atractiva_sm.svg"
             alt="Logo de Ciudad de Buenos Aires"
             height="40"
           />

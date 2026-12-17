@@ -247,7 +247,7 @@ export const HERO_CON_ETIQUETAS = `<header class="hero bg-content-hero-dark">
           convivencia armónica y responsable de las mascotas y sus responsables en el espacio público.
         </p>
       </div>
-      <div class="d-flex flex-wrap column-gap-2 row-gap-4">
+      <div class="d-flex flex-wrap column-gap-2 row-gap-4 align-items-center">
         <span class="me-3 fw-semibold">Texto de las etiquetas: </span>
         <span class="badge badge-s-default">Etiqueta</span>
         <span class="badge badge-s-default">Etiqueta</span>

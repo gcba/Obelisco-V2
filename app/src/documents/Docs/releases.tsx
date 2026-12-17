@@ -19,6 +19,101 @@ const ReleasesComponents: React.FC = () => {
   const versionPages = { text: ` ${version}`, url: 'https://github.com/gcba/Obelisco-V2/releases/latest', id: 1 };
   const sections = [
     {
+      title: 'Versión 1.20.0',
+      date: 'XX/12/2026',
+      content: (
+        <ul className="docs-list">
+          <p>La Versión 1.20.0 contiene lo siguiente: </p>
+          <li>
+            Se crea el componente; <strong>Contenido estático</strong>.
+            <ul>
+              <li>
+                En{' '}
+                <a href="https://gcba.github.io/Obelisco-V2/documentation/update-component#section-change-22">
+                  Cambios en componentes
+                </a>{' '}
+                está la documentación de las nuevas clases.
+              </li>
+            </ul>
+          </li>
+
+          <li>
+            <strong>Correciones (fix):</strong>
+            <ul>
+              <li>
+                Componente Alerta
+                <ul>
+                  <li>Se actualizan los colores de los íconos</li>
+                  <li>
+                    Se corrige el redondeado del borde de <code> 6px </code> a <code> 16px </code>.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Destacado lateral
+                <ul>
+                  <li>
+                    Se corrige el redondeado del borde de <code> 0.5rem </code> a <code> 32px </code>.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Destacado banner
+                <ul>
+                  <li>
+                    Se corrige el redondeado del borde de <code> 0.5rem </code> a <code> 0px </code>.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Destacado
+                <ul>
+                  <li>
+                    El accionable botón, desplegables y botón de navegación, de <code>360px</code> hacia abajo, ocupan
+                    el 100% del ancho.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Carrusel
+                <ul>
+                  <li>
+                    El accionable botón, desplegables y botón de navegación, de <code>360px</code> hacia abajo, ocupan
+                    el 100% del ancho.{' '}
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Header con cintillo
+                <ul>
+                  <li>
+                    Se corrige el <code> code view</code>.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Footer
+                <ul>
+                  <li>
+                    Se corrigen el <code> code view</code>. Las urls a los logos ahora tienen links productivos y se ven
+                    los logos al copiar el footer.
+                  </li>
+                </ul>
+              </li>
+              <li>
+                Cabecera de página
+                <ul>
+                  <li>
+                    Se le agrega <code> align-items-center </code> al contenido de etiquetas.
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      ),
+    },
+    {
       title: 'Versión 1.19.1',
       date: '06/10/2026',
       content: (
@@ -85,9 +180,11 @@ const ReleasesComponents: React.FC = () => {
             <li>Se actualizan los logos de BA.</li>
             <li>
               <strong>Correciones (fix):</strong>
-              <ul>Se corrige la disposición de los botones de footer en responsive.</ul>
               <ul>
-                Se corrige el estado <code>focus</code> de las Tarjetas horizontales con ícono, sin borde.
+                <li>Se corrige la disposición de los botones de footer en responsive.</li>
+                <li>
+                  Se corrige el estado <code>focus</code> de las Tarjetas horizontales con ícono, sin borde.
+                </li>
               </ul>
             </li>
           </ul>

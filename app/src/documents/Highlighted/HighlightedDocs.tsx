@@ -948,7 +948,7 @@ const HighlightedDocs: React.FC = () => {
       subtitle: 'Banner',
       content: (
         <>
-          <p className="text-md">
+          <p className="text-md mb-4">
             Muestra un solo contenido destacado con imagen, título, descripción y acciones. Se usa para resaltar un
             servicio, una campaña o un contenido prioritario de la página. Puede ir con o sin imagen.
           </p>
@@ -966,7 +966,7 @@ const HighlightedDocs: React.FC = () => {
       subtitle: 'Conjunto',
       content: (
         <>
-          <p className="text-md">
+          <p className="text-md mb-4">
             Muestra dos destacados, uno al lado del otro, cada uno con imagen, título, descripción y acciones. Se usa
             cuando hay dos contenidos con la misma prioridad. Siempre va de a dos:{' '}
             <strong>nunca se usa un destacado conjunto solo.</strong>
@@ -1033,7 +1033,7 @@ const HighlightedDocs: React.FC = () => {
             <li>Enlace: para dirigir a un sitio externo a buenosaires.gob.ar. Indica que se abre en otra pestaña.</li>
           </ul>
 
-          <p className="text-md">
+          <p className="text-md mb-4">
             En mobile, los botones ocupan todo el ancho y se apilan; el enlace mantiene el ancho de su texto.
           </p>
 
@@ -1060,7 +1060,7 @@ const HighlightedDocs: React.FC = () => {
             alt="Ejemplo de destacado ban ner"
             width="800"
             height="200"
-            className="img-fluid"
+            className="img-fluid mt-3"
           />
 
           <div className="responsive-scroll mt-4" tabIndex={0}>
@@ -1252,8 +1252,8 @@ const HighlightedDocs: React.FC = () => {
       content: (
         <>
           <p className="text-md   pt-2">
-            Las alertas deben incluir etiquetas semánticas y atributos ARIA que comuniquen correctamente su propósito y
-            estado al usuario, especialmente a las tecnologías asistivas.
+            El destacado está construido para ser accesible mediante navegación por teclado y reconocible por lectores
+            de pantalla. Solo las acciones reciben el foco.
           </p>
           <p className="text-md">
             El atributo <i>role=&quot;alert&quot;</i> informa al lector de pantalla que el contenido es importante y

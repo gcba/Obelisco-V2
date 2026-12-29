@@ -356,7 +356,7 @@ const ModalDocs: React.FC = () => {
             lectores de pantalla, comunicando su estado de forma clara.
           </p>
           <span className="badge badge-s-default ms-1">Tab</span>
-          <span className="badge badge-s-default">SHIFT + TAB</span>
+          <span className="badge badge-s-default">Shift + Tab</span>
           <span className="badge badge-s-default">Enter</span>
           <span className="badge badge-s-default">Space</span>
           <span className="badge badge-s-default">Scape</span>

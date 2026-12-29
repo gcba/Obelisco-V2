@@ -26,7 +26,7 @@ $border-radius-lg: 30px;
 
 // Variante botones
 
-@mixin accionable-desplegable-heros {
+@mixin accionable-desplegable-boton-heros {
   @media (width <= 360px) {
     .dropdown {
       width: 100%;

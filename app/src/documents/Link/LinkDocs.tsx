@@ -745,7 +745,7 @@ const LinkDocs: React.FC = () => {
             El componente de enlace está construido para ser reconocido por herramientas de asistencia como la
             navegación por teclado o lectores por voz.
           </p>
-          <span className="badge badge-s-default">TAB</span>
+          <span className="badge badge-s-default">Tab</span>
           <span className="badge badge-s-default">Enter</span>
           <p className="text-md mb-4">
             Utilizando el <i>tab</i> la persona usuaria puede navegar a través de elementos de la interfaz. Además, con

@@ -258,7 +258,7 @@ const BreadcrumbDocs: React.FC = () => {
             El componente de migas de pan está construido para ser reconocido por herramientas de asistencia como la
             navegación por teclado o lectores por voz.
           </p>
-          <span className="badge badge-s-default">TAB</span>
+          <span className="badge badge-s-default">Tab</span>
           <span className="badge badge-s-default">Enter</span>
 
           <p className="text-md mt-4">

@@ -126,7 +126,7 @@ const HeroMultimediaDocs: React.FC = () => {
                           brevemente su función.
                         </p>
 
-                        <div className="container-dropdowns">
+                        <div className="nav-pills d-grid d-sm-flex flex-wrap column-gap-2 row-gap-4">
                           <div className="dropdown">
                             <button
                               type="button"
@@ -410,7 +410,7 @@ const HeroMultimediaDocs: React.FC = () => {
                         </p>
 
                         {/* Accionable desplegables */}
-                        <div className="container-dropdowns">
+                        <div className="nav-pills d-grid d-sm-flex flex-wrap column-gap-2 row-gap-4">
                           <div className="dropdown">
                             <button
                               type="button"
@@ -460,6 +460,14 @@ const HeroMultimediaDocs: React.FC = () => {
                               </a>
                             </div>
                           </div>
+
+                          {/* Boton de navegacion */}
+                          <div className="nav-item">
+                            <a className="nav-link nav-link-lg border-link" href="">
+                              Botón
+                            </a>
+                          </div>
+                          {/* Boton de navegacion */}
                         </div>
                         {/* Accionable desplegables */}
                       </div>
@@ -864,8 +872,8 @@ const HeroMultimediaDocs: React.FC = () => {
             El componente Cabecera de página está construido para ser accesible mediante navegación por teclado y
             reconocible por lectores de pantalla.{' '}
           </p>
-          <span className="badge badge-s-default ms-1">TAB</span>
-          <span className="badge badge-s-default">ENTER</span>
+          <span className="badge badge-s-default ms-1">Tab</span>
+          <span className="badge badge-s-default">Enter</span>
           <p className="text-md">
             Utilizando el tab la persona usuaria puede navegar a través de elementos de la interfaz. Acciones como
             accionar botones o abrir desplegables se pueden realizar con las teclas Enter o space, y controlar con las

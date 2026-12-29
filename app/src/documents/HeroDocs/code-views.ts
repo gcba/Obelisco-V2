@@ -247,7 +247,7 @@ export const HERO_CON_ETIQUETAS = `<header class="hero bg-content-hero-dark">
           convivencia armónica y responsable de las mascotas y sus responsables en el espacio público.
         </p>
       </div>
-      <div class="d-flex flex-wrap column-gap-2 row-gap-4">
+      <div class="d-flex flex-wrap column-gap-2 row-gap-4 align-items-center">
         <span class="me-3 fw-semibold">Texto de las etiquetas: </span>
         <span class="badge badge-s-default">Etiqueta</span>
         <span class="badge badge-s-default">Etiqueta</span>
@@ -347,6 +347,11 @@ export const HERO_CON_DESPLEGABLES = `<header class="hero bg-content-hero-light"
               <span class="item-text">Opción de navegación</span>
             </a>
           </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-link nav-link-lg border-link" href="">
+            Botón
+          </a>
         </div>
       </div>
     </div>

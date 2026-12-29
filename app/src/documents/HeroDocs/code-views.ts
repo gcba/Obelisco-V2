@@ -348,6 +348,11 @@ export const HERO_CON_DESPLEGABLES = `<header class="hero bg-content-hero-light"
             </a>
           </div>
         </div>
+        <div class="nav-item">
+          <a class="nav-link nav-link-lg border-link" href="">
+            Botón
+          </a>
+        </div>
       </div>
     </div>
   </div>

@@ -301,7 +301,7 @@ const HeroHeaderDocs: React.FC = () => {
                         </div>
 
                         {/* desplegables */}
-                        <div className="d-grid d-sm-flex flex-wrap column-gap-2 row-gap-4">
+                        <div className="nav-pills d-grid d-sm-flex flex-wrap column-gap-2 row-gap-4">
                           {/* <!-- Inicio Desplegable de navegación 1 --> */}
                           <div className="dropdown">
                             <button
@@ -380,6 +380,13 @@ const HeroHeaderDocs: React.FC = () => {
                             </div>
                           </div>
                           {/* <!-- Fin Desplegable de navegación 3 --> */}
+                          {/* Boton de navegacion */}
+                          <div className="nav-item">
+                            <a className="nav-link nav-link-lg border-link" href="">
+                              Botón
+                            </a>
+                          </div>
+                          {/* Boton de navegacion */}
                         </div>
                         {/* desplegables */}
                       </div>

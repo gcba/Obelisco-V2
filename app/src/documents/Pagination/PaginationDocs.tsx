@@ -571,7 +571,7 @@ const PaginationDocs: React.FC = () => {
             El componente de Paginado está construido para ser accesible mediante navegación por teclado y reconocible
             por lectores de pantalla, comunicando sus diferentes estados de forma clara.
           </p>
-          <span className="badge badge-s-default">TAB</span>
+          <span className="badge badge-s-default">Tab</span>
           <span className="badge badge-s-default">Enter</span>
           <p className="text-md mt-2 mb-4">
             Utilizando el <i>tab</i> la persona usuaria puede navegar a través de elementos de la interfaz. Además, con

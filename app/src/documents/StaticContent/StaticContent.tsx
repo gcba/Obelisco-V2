@@ -14,7 +14,7 @@ import { CONTENIDO_ESTATICO_3_COLS, CONTENIDO_ESTATICO_2_COLS } from './code-vie
 
 const SECTIONS_DEV = [
   {
-    title: 'Tres columnas',
+    title: 'Dos columnas',
     firstTitle: true,
     content: (
       <CodeBox codeHTML={CONTENIDO_ESTATICO_2_COLS}>
@@ -52,7 +52,7 @@ const SECTIONS_DEV = [
     ),
   },
   {
-    title: 'Dos columnas',
+    title: 'Tres columnas',
     content: (
       <CodeBox codeHTML={CONTENIDO_ESTATICO_3_COLS}>
         <div className="container">
